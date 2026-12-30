@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts (Optional, for 'Poppins' or similar) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+      <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link href="css/main.css" rel="stylesheet" type="text/css">
+
+</head>
+<body>
+
+<!-- Header (Navbar) Section -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="images/logo.png" alt="Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="listing.html">Listing</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sell.html">Sell</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Blog.html">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact_us.html">Contact Us</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="realstate.html">Realestate Now</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#verifyAgentModal">Verify Agent</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="favorites.html">Favorites</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index_ar.html" class="btn btn-primary-custom d-flex align-items-center">
+                        <img src="images/flag.png" alt="Language Icon" class="me-2 rounded-circle">
+                        Arabic
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Overlay for mobile navigation -->
+<div class="navbar-overlay"></div>
+
+<section class="single">
+    <div class="container-fluid">
+        <div class="single-hero">
+            <div class="single_slider owl-carousel owl-theme">
+                <div class="item">
+                    <img src="images/single_img.png">
+                </div>
+                <div class="item">
+                    <img src="images/single_img.png">
+                </div>
+                <div class="item">
+                    <img src="images/single_img.png">
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-between align-items-end">
+            <div class="col-md-6">
+                <div class="single_info">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <img src="images/Favorites.png">
+                        <span class="badge-custom">Compound</span>
+                    </div>
+                    <h1>O West Orascom in October Gardens by Orascom Development Egypt</h1>
+                    <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap mt-5">
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-coins me-3 text-warning"></i>
+                            <div>
+                                <p class="text-muted small mb-0">Developer Start Price</p>
+                                <p class="fw-bold mb-0"> 13,300,375 EGP</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-coins me-3 text-warning"></i>
+                            <div>
+                                <p class="text-muted small mb-0">Resale Start Price</p>
+                                <p class="fw-bold mb-0"> 13,300,375 EGP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="single_contact">
+                    <div class="d-flex align-items-center justify-content-between gap-3 mb-4">
+                        <a href="#" class="btn"><i class="bi bi-telephone-fill"></i>Call Us</a>
+                        <a href="#" class="btn whatsapp"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+                    </div>
+                    <a href="#" class="btn map"><i class="fa-solid fa-map-location-dot"></i>Map View</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-between mt-5">
+            <!-- Property Details Column -->
+            <div class="col-md-6">
+                <div class="property-details-section">
+                    <div class="property-header">
+                        <h2>Chalet</h2>
+                        <span class="area">160m²</span>
+                    </div>
+                    <ul class="details-list">
+                        <li>
+                            <span>Reference No.</span>
+                            <strong>53018</strong>
+                        </li>
+                        <li>
+                            <span>Bedrooms</span>
+                            <strong>3</strong>
+                        </li>
+                        <li>
+                            <span>Bathrooms</span>
+                            <strong>2</strong>
+                        </li>
+                        <li>
+                            <span>Delivery In</span>
+                            <strong>Delivered</strong>
+                        </li>
+                        <li>
+                            <span>Compound</span>
+                            <strong class="highlight-value">La Vista Bay</strong>
+                        </li>
+                        <li>
+                            <span>Sale Type</span>
+                            <strong>Resale</strong>
+                        </li>
+                        <li>
+                            <span>Finishing</span>
+                            <strong>Finished</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Payment Plans Column -->
+            <div class="col-md-5">
+                <h2 class="mb-5">Payment Plans</h2>
+                <div class="payment-plans-section">
+                    <div class="payment-card">
+                        <span class="percentage">10%</span>
+                        <div class="details">
+                            <p>Down Payment</p>
+                        </div>
+                        <span class="years">9 Years</span>
+                    </div>
+                    <div class="payment-card">
+                        <span class="percentage">05%</span>
+                        <div class="details">
+                            <p>Down Payment</p>
+                        </div>
+                        <span class="years">9 Years</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="banner" style="background-color: #fff;">
+  <div class="container-fluid">
+    <!-- slider -->
+    <div class="banner_slider owl-carousel owl-theme">
+      <div class="item">
+        <div class="img_box">
+          <img src="images/banner_slide_1.png">
+        </div>
+      </div>
+      <div class="item">
+        <div class="img_box">
+          <img src="images/banner_slide_2.png">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container-fluid">
+    <div class="amenities-section">
+        <h2>Amenities</h2>
+        <div class="row text-center">
+                <div class="amenity-item">
+                    <!-- Clubhouse Icon (SVG) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7V17L12 22L22 17V7L12 2ZM12 4.3L19.5 8.2V15.8L12 19.7L4.5 15.8V8.2L12 4.3ZM12 11C10.3431 11 9 9.65685 9 8C9 6.34315 10.3431 5 12 5C13.6569 5 15 6.34315 15 8C15 9.65685 13.6569 11 12 11ZM12 13C14.2091 13 16 11.2091 16 9C16 6.79086 14.2091 5 12 5C9.79086 5 8 6.79086 8 9C8 11.2091 9.79086 13 12 13ZM12 15C10.8954 15 10 14.1046 10 13C10 11.8954 10.8954 11 12 11C13.1046 11 14 11.8954 14 13C14 14.1046 13.1046 15 12 15Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>Clubhouse</p>
+                </div>
+
+                <div class="amenity-item">
+                    <!-- Schools Icon (SVG) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 3L2 8V21H22V8L12 3ZM4 9.4L12 5.3L20 9.4V19H4V9.4ZM11 10H13V17H11V10ZM7 10H9V17H7V10ZM15 10H17V17H15V10Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>Schools</p>
+                </div>
+
+                <div class="amenity-item">
+                    <!-- Business Hub Icon (SVG) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 11V3H14V11H22ZM12 13H2V21H12V13ZM22 21V13H14V21H22ZM12 3H2V11H12V3Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>Business Hub</p>
+                </div>
+
+                <div class="amenity-item">
+                    <!-- Sports Clubs Icon (SVG - using a generic sports icon) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.58 20 4 16.42 4 12C4 7.58 7.58 4 12 4C16.42 4 20 7.58 20 12C20 16.42 16.42 20 12 20ZM11 15H13V9H11V15ZM10 12H14V10H10V12Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>Sports Clubs</p>
+                </div>
+
+                <div class="amenity-item">
+                    <!-- Mosque Icon (SVG) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L9 5V7H15V5L12 2ZM17 7H7V21H17V7ZM12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>Mosque</p>
+                </div>
+
+                <div class="amenity-item">
+                    <!-- Disability support Icon (SVG - using a wheelchair icon) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.58 20 4 16.42 4 12C4 7.58 7.58 4 12 4C16.42 4 20 7.58 20 12C20 16.42 16.42 20 12 20ZM15.5 10C16.3284 10 17 9.32843 17 8.5C17 7.67157 16.3284 7 15.5 7C14.6716 7 14 7.67157 14 8.5C14 9.32843 14.6716 10 15.5 10ZM12 12C10.8954 12 10 12.8954 10 14C10 15.1046 10.8954 16 12 16C13.1046 16 14 15.1046 14 14C14 12.8954 13.1046 12 12 12ZM7 14C7 13.4477 7.44772 13 8 13H9V11H7V10H9.5C10.0523 10 10.5 10.4477 10.5 11V14.5C10.5 15.0523 10.0523 15.5 9.5 15.5H7V14Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>Disability support</p>
+                </div>
+
+                <div class="amenity-item">
+                    <!-- Bicycles lanes Icon (SVG - using a bicycle icon) -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.58 20 4 16.42 4 12C4 7.58 7.58 4 12 4C16.42 4 20 7.58 20 12C20 16.42 16.42 20 12 20ZM15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12ZM12 13C12.5523 13 13 12.5523 13 12C13 11.4477 12.5523 11 12 11C11.4477 11 11 11.4477 11 12C11 12.5523 11.4477 13 12 13ZM18 12C18 14.7614 15.7614 17 13 17H11V15H13C14.6569 15 16 13.6569 16 12C16 10.3431 14.6569 9 13 9H11V7H13C15.7614 7 18 9.23858 18 12Z" fill="#AAAAAA"/>
+                    </svg>
+                    <p>bicycles lanes</p>
+                </div>
+
+        </div>
+    </div>
+    <div class="row">
+        <!-- Contact Form Section -->
+        <div class="col-lg-6 col-md-12">
+            <div class="contact-form-section">
+                <h2>Let's Find Your Perfect Property</h2>
+                <p>Have questions or ready to take the next step? Whether you're buying, selling, or just exploring options.</p>
+                <form>
+                    <input type="text" class="form-control" placeholder="Name">
+                    <input type="text" class="form-control" placeholder="Phone Number">
+                    <select class="form-select form-control">
+                        <option selected>Location</option>
+                        <option value="1">Location 1</option>
+                        <option value="2">Location 2</option>
+                        <option value="3">Location 3</option>
+                    </select>
+                    <textarea class="form-control" placeholder="Message"></textarea>
+                    <button type="submit" class="btn btn-send-message">Send Message</button>
+                    <button type="button" class="btn btn-request-meeting">Request a meeting</button>
+                </form>
+                <div class="contact-info">
+                    <div>
+                        <span>Email Address</span>
+                        <strong>support@homequest.com</strong>
+                    </div>
+                    <div>
+                        <span>Phone Call</span>
+                        <strong>+0291801920</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 col-md-12">
+            <div class="about-section">
+                <h2>About O West Orascom</h2>
+                <p>O West Compound is one of the most elite projects by Orascom Development in the 6th of October City. It is a perfect fully integrated gated community, spreading across 1,007 acres of land, where every sqm of the compound was utilized to offer you a one-of-a-kind experience.</p>
+                <p>Orascom crafted a distinguishing master plan for O West 6 October Compound. It features numberless comfortable and luxurious facilities as well as lavish homes. It also implemented a wide range of premium services in the project to grant the residents a comfortable lifestyle at its finest.</p>
+                <p>The comfortable living experience of O West Compound also includes a prime location that you can easily commute from. Orascom made sure you experience a convenient lifestyle outside as well as inside.</p>
+                <p>It also merged these advantages with luxury, building a notable collection of elite homes in the O West Compound, with different layouts and sizes to cater to different families.</p>
+                <!-- Additional paragraphs for "Show less" functionality -->
+                <p class="additional-text" style="display: none;">O West Compound is one of the most elite projects by Orascom Development in the 6th of October City. It is a perfect fully integrated gated community, spreading across 1,007 acres of land, where every sqm of the compound was utilized to offer you a one-of-a-kind experience.</p>
+                <p class="additional-text" style="display: none;">Orascom crafted a distinguishing master plan for O West 6 October Compound. It features numberless comfortable and luxurious facilities as well as lavish homes. It also implemented a wide range of premium services in the project to grant the residents a comfortable lifestyle at its finest.</p>
+                <p class="additional-text" style="display: none;">The comfortable living experience of O West Compound also includes a prime location that you can easily commute from. Orascom made sure you experience a convenient lifestyle outside as well as inside.</p>
+                <p class="additional-text" style="display: none;">It also merged these advantages with luxury, building a notable collection of elite homes in the O West Compound, with different layouts and sizes to cater to different families.</p>
+                <button class="show-less-button" id="toggleAbout">Show more</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="faq-section">
+        <h2>FAQs</h2>
+        <div class="accordion" id="faqAccordion">
+            <!-- FAQ Item 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        What Is The Location Of O West?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        6th Of October
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ Item 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Who Is The Developer Of O West Compound?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Orascom Development
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ Item 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        What Is The Area Of O West Orascom Compound?
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        1,007 acres of land
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+                
+</div>
+
+<section class="latest recommend mt-5" style="background-color:#fff;background-image: url(images/latest_news_bg.svg);">
+  <div class="container-fluid">
+    <h2 class="head text-dark">Explore Properties In O West Orascom</h2>
+
+    <div class="property_slider owl-carousel owl-theme">
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="#">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+              </div>
+        </div>
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="#">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+              </div>
+        </div>
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="#">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+              </div>
+        </div>
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="#">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+              </div>
+        </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="Phases">
+  <div class="container-fluid">
+    <h2 class="head mb-4">Phases</h2>
+    <div class="Phases_slider owl-carousel owl-theme">
+      <div class="item">
+        <div class="phases_card">
+            <img src="images/phases_1.png">
+            <div class="compound-card-content">
+                <h3>O west Orascom</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="phases_card">
+            <img src="images/phases_1.png">
+            <div class="compound-card-content">
+                <h3>O west Orascom</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="phases_card">
+            <img src="images/phases_1.png">
+            <div class="compound-card-content">
+                <h3>O west Orascom</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="phases_card">
+            <img src="images/phases_1.png">
+            <div class="compound-card-content">
+                <h3>O west Orascom</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="main-footer">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-3 col-md-12 mb-4 mb-lg-0 footer-logo-section">
+                <img src="images/logo.svg" alt="Footer Logo">
+                <div class="footer-social-icons mt-3">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                <h3>Pages</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Search</a></li>
+                    <li><a href="#">Sell</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Verify Agent</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <h3>Developers</h3>
+                <ul>
+                    <li><a href="#">Madinet Masr</a></li>
+                    <li><a href="#">Redcon for Offices and Commercial Centers</a></li>
+                    <li><a href="#">Taj Misr Developments</a></li>
+                    <li><a href="#">El Attal Holding</a></li>
+                    <li><a href="#">Roya Developments</a></li>
+                    <li><a href="#">Housing and Development Properties HDP</a></li>
+                    <li><a href="#">Starlight Developments</a></li>
+                    <li><a href="#">Al Marasem Development</a></li>
+                    <li><a href="#">Orascom Development Egypt</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Customer support</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0 footer-contact-info">
+                <h3>Contact Info</h3>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                    </svg>
+                    020 1234 5678
+                </p>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                        <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144L9.239 8.83l-1.163.712zM16 4.697v7.104l-5.803-3.558z"/>
+                    </svg>
+                    info@wheels.com
+                </p>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+                        <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+                    </svg>
+                    163 Kensington High Street, Egypt
+                </p>
+            </div>
+        </div>
+        <div class="row footer-bottom text-center">
+            <div class="col-12">
+                <p>Designed by <img src="images/tqnia_logo.svg">All rights are saved</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS Bundle (Popper included) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

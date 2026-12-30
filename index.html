@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts (Optional, for 'Poppins' or similar) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+      <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link href="css/main.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+<!-- Header (Navbar) Section -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="images/logo.png" alt="Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="listing.html">Listing</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sell.html">Sell</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Blog.html">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact_us.html">Contact Us</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="realstate.html">Realestate Now</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#verifyAgentModal">Verify Agent</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="favorites.html">Favorites</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index_ar.html" class="btn btn-primary-custom d-flex align-items-center">
+                        <img src="images/flag.png" alt="Language Icon" class="me-2 rounded-circle">
+                        Arabic
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Overlay for mobile navigation -->
+<div class="navbar-overlay"></div>
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container-fluid">
+        <img src="images/hero_bg.png">
+      <h1 class="hero-title">
+          Find Nearby <span class="highlight">Luxurious</span> Estates!
+      </h1>
+
+      <div class="search-container mt-4">
+        <ul class="nav nav-tabs search-tabs mb-3">
+          <li class="nav-item">
+            <a class="btn nav-link active" data-bs-toggle="tab" href="#Compounds">Compounds</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn nav-link" data-bs-toggle="tab" href="#Properties">Properties</a>
+          </li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane active" id="Compounds">
+              <div class="input-group search-input-group mb-3">
+                <input type="text" class="form-control" placeholder="Area, Compound, No. CCDC Bedroom" aria-label="Search area">
+                <button class="btn btn-search" type="button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                        <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.08.114l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.114-.08zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="row g-3">
+                <div class="col-lg-3 col-sm-4">
+                    <div class="dropdown filter-dropdown">
+                        <button class="btn dropdown-toggle" type="button" id="propertyType" data-bs-toggle="dropdown" aria-expanded="false">
+                            Property Type
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="propertyType">
+                            <li><a class="dropdown-item" href="#">Apartment</a></li>
+                            <li><a class="dropdown-item" href="#">Villa</a></li>
+                            <li><a class="dropdown-item" href="#">Townhouse</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4">
+                    <div class="dropdown filter-dropdown">
+                        <button class="btn dropdown-toggle" type="button" id="bedBath" data-bs-toggle="dropdown" aria-expanded="false">
+                            Bed & Bath
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="bedBath">
+                            <li><a class="dropdown-item" href="#">1 Bed, 1 Bath</a></li>
+                            <li><a class="dropdown-item" href="#">2 Bed, 2 Bath</a></li>
+                            <li><a class="dropdown-item" href="#">3+ Bed, 2+ Bath</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-4">
+                    <div class="dropdown filter-dropdown">
+                        <button class="btn dropdown-toggle" type="button" id="priceRange" data-bs-toggle="dropdown" aria-expanded="false">
+                            Price Range
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="priceRange">
+                            <li><a class="dropdown-item" href="#">$100k - $300k</a></li>
+                            <li><a class="dropdown-item" href="#">$300k - $700k</a></li>
+                            <li><a class="dropdown-item" href="#">$700k+</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="Properties">
+            <div class="input-group search-input-group mb-3">
+                <input type="text" class="form-control" placeholder="Area, Compound, No. CCDC Bedroom" aria-label="Search area">
+                <button class="btn btn-search" type="button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                        <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.08.114l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.114-.08zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="dropdown filter-dropdown">
+                        <button class="btn dropdown-toggle" type="button" id="propertyType" data-bs-toggle="dropdown" aria-expanded="false">
+                            Property Type
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="propertyType">
+                            <li><a class="dropdown-item" href="#">Apartment</a></li>
+                            <li><a class="dropdown-item" href="#">Villa</a></li>
+                            <li><a class="dropdown-item" href="#">Townhouse</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="dropdown filter-dropdown">
+                        <button class="btn dropdown-toggle" type="button" id="bedBath" data-bs-toggle="dropdown" aria-expanded="false">
+                            Bed & Bath
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="bedBath">
+                            <li><a class="dropdown-item" href="#">1 Bed, 1 Bath</a></li>
+                            <li><a class="dropdown-item" href="#">2 Bed, 2 Bath</a></li>
+                            <li><a class="dropdown-item" href="#">3+ Bed, 2+ Bath</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="dropdown filter-dropdown">
+                        <button class="btn dropdown-toggle" type="button" id="priceRange" data-bs-toggle="dropdown" aria-expanded="false">
+                            Price Range
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="priceRange">
+                            <li><a class="dropdown-item" href="#">$100k - $300k</a></li>
+                            <li><a class="dropdown-item" href="#">$300k - $700k</a></li>
+                            <li><a class="dropdown-item" href="#">$700k+</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="explore-card">
+          <h6>Beady To Explore?</h6>
+          <p>Start exploring our properties now!</p>
+          <button class="btn">Explore now!</button>
+      </div>
+
+    </div>
+</section>
+
+<section class="looking_for text-center">
+    <div class="container-fluid">
+        <h2 class="text-start">What Are You Looking For ?</h2>
+        <div class="row align-items-stretch">
+            <div class="col-lg-6 col-md-12">
+                <div class="image-card large-card">
+                    <img src="images/looking_1.png" alt="Large Living Room">
+                    <div class="image-card-overlay">
+                        <button class="btn">Start Now!</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="image-card small-card">
+                            <img src="images/looking_1.png" alt="Developer Units">
+                            <div class="image-card-overlay">
+                                <button class="btn">Developer Units</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="image-card small-card">
+                            <img src="images/looking_1.png" alt="Resale Units">
+                            <div class="image-card-overlay">
+                                <button class="btn">Resale Units</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 col-md-12 col-sm-12">
+                        <div class="image-card small-card mt-md-3 mt-lg-4"> <!-- Adjust margin-top for spacing -->
+                            <img src="images/looking_1.png" alt="Offers">
+                            <div class="image-card-overlay">
+                                <button class="btn">Offers</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="latest">
+  <div class="container-fluid">
+    <h2 class="head">Latest</h2>
+
+    <div class="property_slider owl-carousel owl-theme">
+        <div class="item">
+            <div class="card property-card position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="card property-card position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="card property-card position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="card property-card position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="compounds">
+  <div class="container-fluid">
+    <h2 class="head">Top Compounds</h2>
+    <div class="compound_slider owl-carousel owl-theme">
+      <div class="item">
+        <div class="compound-card">
+            <img src="images/compound_1.png" alt="Compound - 01">
+            <div class="compound-card-content">
+                <h3>Compound - 01</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="compound-card">
+            <img src="images/compound_1.png" alt="Compound - 01">
+            <div class="compound-card-content">
+                <h3>Compound - 01</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="compound-card">
+            <img src="images/compound_1.png" alt="Compound - 01">
+            <div class="compound-card-content">
+                <h3>Compound - 01</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="compound-card">
+            <img src="images/compound_1.png" alt="Compound - 01">
+            <div class="compound-card-content">
+                <h3>Compound - 01</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="banner">
+  <div class="container-fluid">
+    <!-- slider -->
+    <div class="banner_slider owl-carousel owl-theme">
+      <div class="item">
+        <div class="img_box">
+          <img src="images/banner_slide_1.png">
+          <div class="banner_text">
+            <h3>realstate Now</h3>
+            <p>
+              Don’t wait, move now & pay later with Al-Bakiri Now!
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="item">
+        <div class="img_box">
+          <img src="images/banner_slide_2.png">
+          <div class="banner_text">
+            <h3>Sell your property</h3>
+            <p>
+              Sell your property in 3 simple steps 
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="top_area">
+  <div class="container-fluid">
+    <h2 class="head">Top Areas</h2>
+    <div class="compound_slider owl-carousel owl-theme">
+      <div class="item">
+        <div class="top_area-card">
+            <img src="images/top_area1.png" alt="Compound - 01">
+            <div class="top_area-card-content">
+                <h3>Compound - 01</h3>
+                <p>289 Properties</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="top_area-card">
+            <img src="images/top_area1.png" alt="Compound - 01">
+            <div class="top_area-card-content">
+                <h3>New Cairo</h3>
+                <p>289 Properties</p>
+                <p>260 Properties Available</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="top_area-card">
+            <img src="images/top_area1.png" alt="Compound - 01">
+            <div class="top_area-card-content">
+                <h3>New Cairo</h3>
+                <p>289 Properties</p>
+                <p>260 Properties Available</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+      <div class="item">
+        <div class="top_area-card">
+            <img src="images/top_area1.png" alt="Compound - 01">
+            <div class="top_area-card-content">
+                <h3>New Cairo</h3>
+                <p>289 Properties</p>
+                <p>260 Properties Available</p>
+            </div>
+            <a href="#" class="arrow-button">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="banner">
+  <div class="container-fluid">
+    <div class="img_box">
+      <img src="images/banner_img.png">
+      <div class="banner_text">
+        <h3>Ready to Make a Move? Contact Us Now!</h3>
+        <p>
+          Contact us today to discuss your property needs and choose the right plan. We’re here to guide you through every step of the process.
+        </p>
+        <a href="#" class="btn">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="latest recommend">
+  <div class="container-fluid">
+    <h2 class="head">Recommended</h2>
+
+    <div class="property_slider owl-carousel owl-theme mt-4">
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="card property-card property-card-dark position-relative">
+                <button class="btn btn-light heart-btn"><i class="far fa-heart"></i></button>
+                <div class="property-image-wrapper">
+                  <div class="img_box">
+                    <img src="images/latest_subtract.png" class="property-image" alt="property">
+                  </div>
+                  <div class="contact-icons">
+                    <a href="#" class="btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-sync-alt"></i></a>
+                    <a href="#" class="btn"><i class="fas fa-link"></i></a>
+                  </div>
+
+                  <div class="d-flex align-items-center justify-content-center property-info">
+                    <span><i class="fa-solid fa-bed"></i>3 beds</span>
+                    <span><i class="fa-solid fa-bath"></i>3 bath</span>
+                    <span><i class="bi bi-aspect-ratio"></i>303 m<sup>2</sup></span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap">
+                  <div>
+                    <h2><a href="single_unite.html">Badya</a></h2>
+                    <p>October gardens</p>
+                  </div>
+                  <h3 class="mb-0">23,500.000 EGP</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact-section">
+    <div class="container-fluid">
+        <div class="row align-items-end">
+            <div class="col-lg-6 col-md-12">
+                <h2 class="text-white">Let's Find Your Perfect Property!</h2>
+                <p>Have questions or ready to take the next step? Whether you're buying, selling, or just exploring options.</p>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <div class="contact-info-header">
+                    <div class="contact-info-item">
+                        <h6>Email Address</h6>
+                        <p>support@homequest.com</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <h6>Phone Call</h6>
+                        <p>+0291801920</p>
+                    </div>
+                </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-lg-6 col-md-12">
+                <div class="contact-image-container">
+                    <img src="images/contact_img.png" alt="Property Image">
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <div class="contact-form-container">  
+                    <form class="contact-form">
+                        <input type="text" class="form-control" placeholder="Name">
+                        <input type="text" class="form-control" placeholder="Phone Number">
+                        <select class="form-control">
+                          <option>Cairo</option>
+                          <option>Alexandria</option>
+                          <option>Giza</option>
+                        </select>
+                        <textarea class="form-control" rows="6" placeholder="Message"></textarea>
+                        <button type="submit" class="btn w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="main-footer">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-3 col-md-12 mb-4 mb-lg-0 footer-logo-section">
+                <img src="images/logo.svg" alt="Footer Logo">
+                <div class="footer-social-icons mt-3">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                <h3>Pages</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Search</a></li>
+                    <li><a href="#">Sell</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Verify Agent</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <h3>Developers</h3>
+                <ul>
+                    <li><a href="#">Madinet Masr</a></li>
+                    <li><a href="#">Redcon for Offices and Commercial Centers</a></li>
+                    <li><a href="#">Taj Misr Developments</a></li>
+                    <li><a href="#">El Attal Holding</a></li>
+                    <li><a href="#">Roya Developments</a></li>
+                    <li><a href="#">Housing and Development Properties HDP</a></li>
+                    <li><a href="#">Starlight Developments</a></li>
+                    <li><a href="#">Al Marasem Development</a></li>
+                    <li><a href="#">Orascom Development Egypt</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Customer support</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0 footer-contact-info">
+                <h3>Contact Info</h3>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                    </svg>
+                    020 1234 5678
+                </p>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                        <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144L9.239 8.83l-1.163.712zM16 4.697v7.104l-5.803-3.558z"/>
+                    </svg>
+                    info@wheels.com
+                </p>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+                        <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+                    </svg>
+                    163 Kensington High Street, Egypt
+                </p>
+            </div>
+        </div>
+        <div class="row footer-bottom text-center">
+            <div class="col-12">
+                <p>Designed by <img src="images/tqnia_logo.svg">All rights are saved</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Verify Sales Agent Modal -->
+<div class="modal fade " id="verifyAgentModal" tabindex="-1" aria-labelledby="verifyAgentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img src="images/modal.png" alt="Building Image">
+                    <div class="call-icon-overlay">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="modal-content-area">
+                    <h3>Verify Your Sales Agent</h3>
+                    <p>Ensure your representative is an Official Al-Bakiri Agent by checking their phone number below.</p>
+                    <input type="text" class="form-control" placeholder="Phone number">
+                </div>
+            </div>
+            <div class="modal-footer modal-footer-custom">
+                <button type="button" class="btn btn-verify">Verify Agent</button>
+                <button type="button" class="btn btn-cancel" data-bs-dismiss="modal">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
